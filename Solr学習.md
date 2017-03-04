@@ -109,7 +109,7 @@ $
 
 ### サンプルデータの登録
 ```
-bin/post -c gettingstarted docs/
+$bin/post -c gettingstarted docs/
 java -classpath /Users/misawa/dev/solr-6.4.1/dist/solr-core-6.4.1.jar -Dauto=yes -Dc=gettingstarted -Ddata=files -Drecursive=yes org.apache.solr.util.SimplePostTool docs/
 SimplePostTool version 5.0.0
 Posting files to [base] url http://localhost:8983/solr/gettingstarted/update...
@@ -119,4 +119,5 @@ POSTing file VelocityResponseWriter.html (text/html) to [base]/extract
 4653 files indexed.
 COMMITting Solr index changes to http://localhost:8983/solr/gettingstarted/update...
 Time spent: 0:01:29.433
+$
 ```
