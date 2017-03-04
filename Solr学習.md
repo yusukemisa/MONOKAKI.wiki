@@ -45,4 +45,4 @@ Started Solr server on port 8983 (pid=25199). Happy searching!
 http://localhost:8983/solr/#/
 ```
 
-![](wiki/image/スクリーンショット 2017-03-04 15.55.28)
+![](https://github.com/yusukemisa/MONOKAKI/wiki/image/スクリーンショット 2017-03-04 15.55.28.png)
