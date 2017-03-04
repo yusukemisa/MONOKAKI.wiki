@@ -35,9 +35,10 @@ LUCENE_CHANGES.txt	bin			docs			server
 
 #### Solr起動
 ```
-$bin/solr start
+bin/solr start -e cloud -noprompt
 Waiting up to 180 seconds to see Solr running on port 8983 [\]  
 Started Solr server on port 8983 (pid=25199). Happy searching!
+:
 ```
 
 #### 起動後コンソールにアクセス
@@ -108,24 +109,5 @@ $
 
 ### サンプルデータの登録
 ```
-# JSON file
-$bin/post -c wizbang events.json
-
-# XML files: 
-$bin/post -c records article*.xml
-
-# CSV file: 
-$bin/post -c signals LATEST-signals.csv
-
-# Directory of files: 
-$bin/post -c myfiles ~/Documents
-
-# Web crawl: 
-$bin/post -c gettingstarted http://lucene.apache.org/solr -recursive 1 -delay 1
-
-# Standard input (stdin): 
-$echo '{commit: {}}' | bin/post -c my_collection -type application/json -out yes -d
-
-# Data as string: 
-$bin/post -c signals -type text/csv -out yes -d $'id,value\n1,0.47'
+bin/post -c gettingstarted docs/
 ```
