@@ -12,5 +12,37 @@ IFがhttpであるため、Javaに限らずどんな言語でも扱うことが�
 
 
 
-## Solrの特徴
+## Solrを始める
+
+#### 下記本家サイトよりダウンロード
+http://lucene.apache.org/solr/
+
+
+#### ダウンロード後展開
+
+```
+$ tar xzf solr-6.4.1.tgz
+```
+
+#### ディレクトリ構成
+
+```
+$ls
+CHANGES.txt		NOTICE.txt		contrib			example
+LICENSE.txt		README.txt		dist			licenses
+LUCENE_CHANGES.txt	bin			docs			server
+```
+
+#### Solr起動
+```
+$bin/solr start
+Waiting up to 180 seconds to see Solr running on port 8983 [\]  
+Started Solr server on port 8983 (pid=25199). Happy searching!
+```
+
+#### 起動後コンソールにアクセス
+```
+http://localhost:8983/solr/#/
+```
+
 
