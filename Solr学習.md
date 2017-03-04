@@ -48,14 +48,14 @@ http://localhost:8983/solr/#/
 ![](https://github.com/yusukemisa/MONOKAKI/wiki/image/solr01.png)
 
 #### Solr停止方法
-```
+```Bash
 $bin/solr stop
 
 Found 2 Solr nodes running! Must either specify a port using -p or -all to stop all Solr nodes on this host.
 ```
 stopだけだと複数起動してる場合どれか指定しろと怒られる
 
-```
+```Bash
 $bin/solr stop -all
 Sending stop command to Solr running on port 7574 ... waiting up to 180 seconds to allow Jetty process 25043 to stop gracefully.
 Sending stop command to Solr running on port 8983 ... waiting up to 180 seconds to allow Jetty process 25199 to stop gracefully.
@@ -64,7 +64,7 @@ $
 若干時間が掛かる（1分くらい）
 
 #### 各コマンドに-helpオプションで使い方確認が可能
-```
+```Bash
 $bin/solr stop -help
 
 Usage: solr stop [-k key] [-p port] [-V]
@@ -79,7 +79,7 @@ Usage: solr stop [-k key] [-p port] [-V]
 ```
 
 #### サーバーの状態確認コマンド
-```
+```Bash
 $bin/solr status
 
 No Solr nodes are running.
