@@ -8,6 +8,6 @@ Welcome to the MONOKAKI wiki!
 
 画像パス例
 ```
-https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.gng
+https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.png
 ```
-![](https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.gng)
+![](https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.png)
