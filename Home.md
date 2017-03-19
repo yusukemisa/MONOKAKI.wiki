@@ -8,6 +8,12 @@ Welcome to the MONOKAKI wiki!
 
 画像パス例
 ```
-https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.png
+https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.gif
 ```
-![](https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.png)
+![](https://github.com/yusukemisa/MONOKAKI/wiki/image/0001.gif)
+
+画像はリポジトリ上になくても外部URL指定でも可能
+```
+![](http://d.hatena.ne.jp/images/diary/w/wiz/2015-10-16.gif)
+```
+![](http://d.hatena.ne.jp/images/diary/w/wiz/2015-10-16.gif)
