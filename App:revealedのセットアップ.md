@@ -62,4 +62,3 @@ ___
  
 You can add slide attributes like above.
 ```
-
