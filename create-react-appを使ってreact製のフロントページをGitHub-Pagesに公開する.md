@@ -6,12 +6,12 @@
 ## 手順
 ### create-react-app 導入
 ```
-yarn install create-react-app
+$yarn install create-react-app
 ```
 
 ### 新規プロジェクト作成
 ```
-create-react-app my-app
+$create-react-app my-app
 
 いろいろ出力し・・・以下が出れば完了
 :
@@ -45,16 +45,17 @@ Happy hacking!
 
 1. リポジトリブラウザの「＋新規リポジトリ」ボタン押下し、「ローカルリポジトリを作成」を選択。
 2. 作成したmy-appを保存先にし、「リモートリポジトリも作成」にチェックを入れて「作成」ボタン押下
-3. 作成後GHE上にリポジトリができていることを確認する。
+3. リモートリポジトリ作成画面では「プライベートリポジトリです」チェックは外す（GHEはプライベートリポジトリは有料）
+4. 作成後GHE上にリポジトリができていることを確認する。
 
 ### プロジェクトのpackage.jsonの設定
 #### 初期化
 ターミナルに戻り
 ```
-cd my-app 
-yarn init
+$cd my-app 
+$yarn init
 # github連携のため必要
-yarn add --dev gh-pages
+$yarn add --dev gh-pages
 ```
 全部Enter押してるだけで良い。package.jsonが更新される
 
@@ -73,7 +74,7 @@ yarn add --dev gh-pages
 
 ### もうデプロイ
 ```
-yarn run deploy
+$yarn run deploy
 ```
 
 #### デプロイ結果確認
