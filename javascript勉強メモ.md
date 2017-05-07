@@ -13,6 +13,8 @@ argv[2以降]:引数
 ```
 
 * process.stdin
+
+標準入力に対する Readable Stream。
 古い？書き方
 ```
 process.stdin.resume();
