@@ -37,4 +37,21 @@ process.stdin.on('end', () => {
   process.stdout.write('end');
 });
 ```
-## イベント駆動制御
+## イベント
+#### イベントを生成するオブジェクトはEventEmitterのインスタンス
+例）
+* net.Server
+* fs.readStream
+
+EventEmitterは全てのイベント処理の大元。
+```
+このonの定義クラス
+xxx.on('date', function(){
+   // onは指定されたイベント（第一引数）に対するリスナー配列の最後にリスナー（第二引数）を追加します。
+   何かの処理（リスナー）
+});
+```
+## ストリーム
+ストリームは全てEventEmitterのインスタンス
+
+
